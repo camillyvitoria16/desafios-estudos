@@ -1,0 +1,25 @@
+<script>
+    /*
+    Problema: Corrida
+    Considere que uma pessoa correu as seguintes distâncias:
+    let distancias = [1400, 1200, 2600, 800, 800, 400];
+    Leia a lista de distâncias e some a distância total que a pessoa correu. Considere que a pessoa demorou duas horas para correr a distância somada. Calcule qual foi a distância total percorrida e a distância que a pessoa percorreu por hora.
+
+    */
+   let distancias = [1400, 1200, 2600, 800, 800, 400];
+   let soma  = 0;
+   let horas = 0;
+   for(let item of distancias){
+    soma += item;
+   }
+   horas = soma / 2;
+
+   alert(`À soma total é ${soma}m \n ele percorreu ${horas}m por hora`);
+
+
+
+
+    /*
+    A pessoa percorreu 7200 metros em duas horas. Portanto percorreu 3600 metros por hora.
+    */
+</script>

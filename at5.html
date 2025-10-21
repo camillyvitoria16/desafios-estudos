@@ -1,0 +1,24 @@
+<script>
+    //Problema: Contar vogais
+    /*
+    Considere o seguinte texto:
+    let texto = 'O rato roeu a roupa do rei de Roma';
+    Conte quantas vogais existem no texto e retorne a quantidade encontrada.
+    
+    UTILIZE FOR...OF!
+    */
+   
+    let texto = 'O rato roeu a roupa do rei de Roma';
+    let vogais = [];
+    Array.from(texto)
+    for(let item of texto){
+       if(item.toUpperCase() == "A" || item.toUpperCase() == "E" || item.toUpperCase() == "I" || item.toUpperCase() == "O"|| item.toUpperCase() == "U"){
+        vogais.push(item);
+       }
+
+    }
+    alert(` O total das vogais é ${vogais.length}`);
+
+    
+
+</script>
